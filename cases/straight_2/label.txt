@@ -1,0 +1,2 @@
+expected: STRAIGHT
+scene: T junction ~12 cm ahead, branch to the LEFT, no green marker near it; track ahead bends slightly right after the junction

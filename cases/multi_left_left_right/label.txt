@@ -1,0 +1,5 @@
+expected: LEFT, LEFT, RIGHT (three marked junctions in sequence)
+J1 ~11 cm: big green below-left of the right-hand crossbar -> LEFT (MODEL MISSED THIS MARKER)
+then unmarked corner (follow line north)
+J2 far: green below-left of the short connector -> LEFT (other green is past the bar, ignore)
+J3: heading west, green north side before the junction -> RIGHT
