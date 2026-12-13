@@ -273,8 +273,6 @@ SONAR_ECHO_PIN = 22            # YOUR TESTED CODE: 'file:function', e.g. 'my_son
                               # folder with get_distance() -> cm (None = bad reading). Empty = built-in HC-SR04 reader
                               # on the pins below (Jetson.GPIO, BOARD numbering).
 # The assignments below are the effective defaults. Zero leaves the built-in sonar unconfigured.
-SONAR_TRIG_PIN = 0            # SET to your wiring if SONAR_READER is empty (0 = not set: sonar off)
-SONAR_ECHO_PIN = 0
 SONAR_PERIOD_S = 0.06         # one ping every 60 ms (HC-SR04 needs >= 60 ms between pings to avoid old echoes)
 SONAR_MIN_CM = 2.0            # readings outside the sensor's range are invalid (HC-SR04: 2 - 400 cm)
 SONAR_MAX_CM = 400.0
