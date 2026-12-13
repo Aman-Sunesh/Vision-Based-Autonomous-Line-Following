@@ -1,39 +1,31 @@
-# Python and notebook caches
+# Python and Jupyter caches
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Runtime state, logs, and recordings
-/runtime.lock
-/logs/
-/tracking_*/
+# Runtime sessions, logs, and recordings
+runtime.lock
+/jetbot/logs/
+/jetbot/tracking_*/
+/jetbot/remote/
+/jetbot/record/
 /robot_logs/
-/remote/
-/record/
-/runtime_rt_original.py.txt
-/_turn_settle_patch/
 
-# Local environment and external-dataset helpers
-/environment.txt
-/regress_dataset.py
-
-# Local camera inputs, rendered previews, and replay outputs
-/frame.jpg
-/frame_square.jpg
-/ipm_check.jpg
-/ipm_clicks.jpg
-/cases/*/frame.jpg
-/cases/*/overlay.jpg
-/cases/*/plan.jpg
-/cases/*/plan_rt.jpg
-/track/field.jpg
-/track/path_drawn.jpg
-/track/run_*.png
-/sim_*.png
-/simrt_*.png
-/test_ipm_*.jpg
-/reports/regress_dataset/
+# Local images and simulator output
+frame.jpg
+frame_square.jpg
+ipm_check.jpg
+ipm_clicks.jpg
+/jetbot/cases/*/overlay.jpg
+/jetbot/cases/*/plan.jpg
+/jetbot/cases/*/plan_rt.jpg
+/tests/track/field.jpg
+/tests/track/path_drawn.jpg
+/tests/track/run_*.png
+sim_*.png
+simrt_*.png
+test_ipm_*.jpg
 
 # External inference assets
 best_combined4.engine
