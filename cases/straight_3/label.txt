@@ -1,0 +1,2 @@
+expected: STRAIGHT
+scene: junction ~12 cm ahead with a short LEFT stub, no green marker; robot approaches at an angle, continuation bends right

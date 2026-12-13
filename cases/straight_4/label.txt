@@ -1,0 +1,2 @@
+expected: STRAIGHT
+scene: T junction ~16 cm ahead, branch to the RIGHT, no green marker; line continues straight (slight curve far ahead); a red stripe is visible at the far end

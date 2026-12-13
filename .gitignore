@@ -1,0 +1,40 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Runtime state, logs, and recordings
+/runtime.lock
+/logs/
+/tracking_*/
+/robot_logs/
+/remote/
+/record/
+/runtime_rt_original.py.txt
+/_turn_settle_patch/
+
+# Local environment and external-dataset helpers
+/environment.txt
+/regress_dataset.py
+
+# Local camera inputs, rendered previews, and replay outputs
+/frame.jpg
+/frame_square.jpg
+/ipm_check.jpg
+/ipm_clicks.jpg
+/cases/*/frame.jpg
+/cases/*/overlay.jpg
+/cases/*/plan.jpg
+/cases/*/plan_rt.jpg
+/track/field.jpg
+/track/path_drawn.jpg
+/track/run_*.png
+/sim_*.png
+/simrt_*.png
+/test_ipm_*.jpg
+/reports/regress_dataset/
+
+# External inference assets
+best_combined4.engine
+best_combined4.onnx

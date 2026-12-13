@@ -1,0 +1,2 @@
+expected: STRAIGHT
+marker: right of track but PAST (above) the crossbar -> ignore

@@ -1,0 +1,2 @@
+expected: RIGHT turn
+marker: below the horizontal branch, right of the vertical track
