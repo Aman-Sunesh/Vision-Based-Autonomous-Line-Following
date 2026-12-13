@@ -1,7 +1,9 @@
-# Preserve the archived source and fixture line endings on every checkout.
-/*.py -text
-/main.ipynb -text
-/ipm_calib.json -text
-/track/track.json -text
-/cases/*/*.json -text
-/cases/*/*.txt -text
+# Preserve source and fixture line endings on every checkout.
+/jetbot/*.py -text
+/tests/*.py -text
+/tools/*.py -text
+/jetbot/main.ipynb -text
+/jetbot/ipm_calib.json -text
+/jetbot/cases/*/*.json -text
+/jetbot/cases/*/*.txt -text
+/tests/track/track.json -text
