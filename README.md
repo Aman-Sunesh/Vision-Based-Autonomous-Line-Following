@@ -1,4 +1,4 @@
-# Vision-Guided Line Following and Autonomous Junction Navigation
+# Real-Time Vision-Based Autonomous Line Following and Junction Navigation
 
 A JetBot that follows black tape, reads green squares to choose junction exits, and stops at a red finish marker or a blocked path. The vision stack projects the camera mask onto the floor and plans a route in centimeters. The motor loop tracks that route and checks the motion gate, frame freshness, and obstacles.
 
